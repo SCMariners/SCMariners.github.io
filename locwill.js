@@ -204,6 +204,9 @@ calreservationEQ.push("Vets");
 calreservation.push(202612072200);
 calreservationEQ.push("Vets");
 
+calreservation.push(202701092000);
+calreservationEQ.push("Eq 4");
+
 calreservation.push(202701112100);
 calreservationEQ.push("Vets");
 calreservation.push(202701252100);
@@ -211,6 +214,9 @@ calreservationEQ.push("Vets");
 
 calreservation.push(202701112200);
 calreservationEQ.push("Vets");
+
+calreservation.push(202701152100);
+calreservationEQ.push("Eq 4");
 
 calreservation.push(202701232200);
 calreservationEQ.push("Eq 7");
